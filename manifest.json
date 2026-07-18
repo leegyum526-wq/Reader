@@ -1,0 +1,16 @@
+{
+  "name": "무드리더 — 분위기 있는 PDF 리더",
+  "short_name": "무드리더",
+  "description": "도서관, 서점, 호텔방 저녁 분위기 속에서 PDF를 읽고 번역하는 리더",
+  "start_url": "./mood-reader-app.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0a0d1c",
+  "theme_color": "#0a0d1c",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
